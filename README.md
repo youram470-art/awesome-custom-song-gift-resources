@@ -16,7 +16,7 @@ A curated list of free tools, guides and ideas for giving a **personalized song 
 ## Occasions
 - [Custom song gift](https://memoriessong.com/custom-song-gift)
 - [Wedding song](https://memoriessong.com/custom-wedding-song) · [Anniversary song](https://memoriessong.com/custom-anniversary-song) · [Birthday song](https://memoriessong.com/custom-birthday-song)
-- [Song for mom](https://memoriessong.com/custom-song-for-mom) · [for dad](https://memoriessong.com/custom-song-for-dad) · [for husband](https://memoriessong.com/custom-song-for-husband) · [for wife](https://memoriessong.com/custom-song-for-wife)
+- [Song for mom](https://memoriessong.com/custom-song-for-mom) · [for dad](https://memoriessong.com/custom-song-for-dad) · [for husband](https://memoriessong.com/custom-song-for-husband) · [for wife](https://memoriessong.com/custom-song-for-wife) · [for girlfriend](https://memoriessong.com/custom-song-for-girlfriend)
 - [Memorial song](https://memoriessong.com/memorial-song) · [Christian songs](https://memoriessong.com/custom-christian-songs)
 
 Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via issues.
