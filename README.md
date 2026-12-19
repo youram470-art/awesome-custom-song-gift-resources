@@ -1,0 +1,22 @@
+# Awesome Custom Song Gift Resources
+
+A curated list of free tools, guides and ideas for giving a **personalized song gift** — wedding, anniversary, birthday, Father's/Mother's Day and memorial songs.
+
+## Free tools
+- [Song Lyrics Generator](https://memoriessong.com/song-lyrics-generator) - free lyric drafts from names and memories.
+- [Custom Song Cost Calculator](https://memoriessong.com/custom-song-cost-calculator) - compare what custom songs cost across services.
+- [Song Gift Card Maker](https://memoriessong.com/song-gift-card-maker) - printable gift card with a scannable QR code to the song.
+
+## Guides
+- [How much does a custom song cost?](https://memoriessong.com/blog/how-much-does-a-custom-song-cost)
+- [How to create a personalized song gift](https://memoriessong.com/blog/how-to-create-a-personalized-song-gift)
+- [Best custom song companies compared (2026)](https://memoriessong.com/blog/best-custom-song-company-comparison-2026)
+- [PrayerSong vs Songfinch vs Memories Song reviews](https://memoriessong.com/blog/prayersong-vs-songfinch-vs-memories-song-reviews)
+
+## Occasions
+- [Custom song gift](https://memoriessong.com/custom-song-gift)
+- [Wedding song](https://memoriessong.com/custom-wedding-song) · [Anniversary song](https://memoriessong.com/custom-anniversary-song) · [Birthday song](https://memoriessong.com/custom-birthday-song)
+- [Song for mom](https://memoriessong.com/custom-song-for-mom) · [for dad](https://memoriessong.com/custom-song-for-dad) · [for husband](https://memoriessong.com/custom-song-for-husband) · [for wife](https://memoriessong.com/custom-song-for-wife)
+- [Memorial song](https://memoriessong.com/memorial-song) · [Christian songs](https://memoriessong.com/custom-christian-songs)
+
+Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via issues.
