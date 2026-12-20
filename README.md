@@ -20,3 +20,9 @@ A curated list of free tools, guides and ideas for giving a **personalized song 
 - [Memorial song](https://memoriessong.com/memorial-song) · [Christian songs](https://memoriessong.com/custom-christian-songs)
 
 Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via issues.
+
+### Family & Milestone Songs (Updated Dec 2026)
+- [Custom Song for Son (from Mom or Dad)](https://memoriessong.com/custom-song-for-son) — Birthday, graduation, and mother-son wedding dance songs ($29, 24h delivery).
+- [Custom Song for Daughter](https://memoriessong.com/custom-song-for-daughter) — Birthday, Sweet 16, graduation, and father-daughter dance songs ($29, 24h delivery).
+- [2026 Custom Song Pricing Breakdown (Forever Songs, Divine Song, Songfinch vs Memories Song)](https://memoriessong.com/blog/how-much-does-a-custom-song-cost)
+- [Best Songfinch & Songlorious Alternatives (2026)](https://memoriessong.com/blog/best-custom-song-company-comparison-2026)
