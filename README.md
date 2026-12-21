@@ -26,3 +26,8 @@ Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via
 - [Custom Song for Daughter](https://memoriessong.com/custom-song-for-daughter) — Birthday, Sweet 16, graduation, and father-daughter dance songs ($29, 24h delivery).
 - [2026 Custom Song Pricing Breakdown (Forever Songs, Divine Song, Songfinch vs Memories Song)](https://memoriessong.com/blog/how-much-does-a-custom-song-cost)
 - [Best Songfinch & Songlorious Alternatives (2026)](https://memoriessong.com/blog/best-custom-song-company-comparison-2026)
+
+### New in December 2026
+- [Free Love Song Maker & Romantic Lyrics Builder](https://memoriessong.com/love-song-maker) — Instant love song lyrics + key, BPM & chords (EN / ES / PT)
+- [Custom Song for Sister & Siblings ($29)](https://memoriessong.com/custom-song-for-sister) — Personalized birthday, wedding toast & sibling tribute songs
+- [Guide: Love Song & Sister Song Prompt Ideas](guides/love-song-and-sister-song-ideas.md)
