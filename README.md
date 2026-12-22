@@ -31,3 +31,8 @@ Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via
 - [Free Love Song Maker & Romantic Lyrics Builder](https://memoriessong.com/love-song-maker) — Instant love song lyrics + key, BPM & chords (EN / ES / PT)
 - [Custom Song for Sister & Siblings ($29)](https://memoriessong.com/custom-song-for-sister) — Personalized birthday, wedding toast & sibling tribute songs
 - [Guide: Love Song & Sister Song Prompt Ideas](guides/love-song-and-sister-song-ideas.md)
+
+### Birthday Song Maker & Sibling Tributes (2026)
+- [Free Birthday Song Maker (EN/ES/PT)](https://memoriessong.com/birthday-song-maker) — Instant personalized happy birthday song lyrics with name, age & chords
+- [Custom Song for Brother](https://memoriessong.com/custom-song-for-brother) — Personalized birthday & wedding toast songs for brothers ($29)
+- [Birthday Lyrics & Brother Song Guide](./guides/birthday-song-lyrics-and-brother-songs.md)
