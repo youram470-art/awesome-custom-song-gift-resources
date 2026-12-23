@@ -36,3 +36,4 @@ Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via
 - [Free Birthday Song Maker (EN/ES/PT)](https://memoriessong.com/birthday-song-maker) — Instant personalized happy birthday song lyrics with name, age & chords
 - [Custom Song for Brother](https://memoriessong.com/custom-song-for-brother) — Personalized birthday & wedding toast songs for brothers ($29)
 - [Birthday Lyrics & Brother Song Guide](./guides/birthday-song-lyrics-and-brother-songs.md)
+- [2026 Custom Wedding Song Maker & Grandparents Song Guide](guides/wedding-song-and-grandparents-songs.md) — Free first dance blueprint tool ([EN](https://memoriessong.com/wedding-song-maker) / [ES](https://memoriessong.com/es/wedding-song-maker) / [PT](https://memoriessong.com/pt/wedding-song-maker)) & [Custom Song for Grandparents](https://memoriessong.com/custom-song-for-grandparents).
