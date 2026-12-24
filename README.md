@@ -37,3 +37,4 @@ Maintained by [Memories Song](https://memoriessong.com). Suggestions welcome via
 - [Custom Song for Brother](https://memoriessong.com/custom-song-for-brother) — Personalized birthday & wedding toast songs for brothers ($29)
 - [Birthday Lyrics & Brother Song Guide](./guides/birthday-song-lyrics-and-brother-songs.md)
 - [2026 Custom Wedding Song Maker & Grandparents Song Guide](guides/wedding-song-and-grandparents-songs.md) — Free first dance blueprint tool ([EN](https://memoriessong.com/wedding-song-maker) / [ES](https://memoriessong.com/es/wedding-song-maker) / [PT](https://memoriessong.com/pt/wedding-song-maker)) & [Custom Song for Grandparents](https://memoriessong.com/custom-song-for-grandparents).
+- [2026 Free Prayer Song Maker & Custom Song for Boyfriend Guide](guides/prayer-song-and-boyfriend-songs.md) — Free Christian prayer lyrics & worship chords tool +  custom song gifts for boyfriends and families.
